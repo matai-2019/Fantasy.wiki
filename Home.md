@@ -1,4 +1,5 @@
 1#user stories
+
 i.As a dungeon master i want to be able to create group and inivte a maximum of 6 players in the group.
 
 ii. i want to be able to remove people from the group
