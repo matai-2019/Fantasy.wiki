@@ -1,14 +1,11 @@
-`getData = () => { // pull data from Firestore
+`  getData = () => { // pull data from Firestore
     let arr = []
     const db = fire.firestore()
-    db.collection('bois').get()
+    db.collection('users').get()
       .then(sshot => {
-        console.log("snapshot: ", sshot)
         sshot.forEach(doc => {
-          console.log('doc: ', doc)
-          console.log('doc.data(): ', doc.data())
           arr.push(doc.data())
         })
-        this.setState({ bois: arr })
+        this.setState({ users: arr })
       })
   }`
