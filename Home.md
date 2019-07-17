@@ -1,13 +1,15 @@
-1#user stories
+1# User Story
 
-i.As a dungeon master i want to be able to create group and inivte a maximum of 6 players in the group.
+1.i.  As a dungeon master I want to be able to create group and invite a maximum of 6 players in the group
 
-ii. i want to be able to remove people from the group
+1.ii.  I want to be able to remove people from the group
 
-2#user stories
-i.i want to be able to message the players personal aswell as players messaging each other
+2# User Story
 
-ii. i dont want the player to be able to message the dungeon master
+2.i. I want to be able to message the players personal as well as players messaging each other
 
-3#user stories
-i. at the end of the d&d session i want the messages to delete
+2.ii. I don't want the player to be able to message the dungeon master
+
+3#User Story
+
+3.i. At the end of the d&d session i want the messages to delete
