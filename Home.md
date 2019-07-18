@@ -1,4 +1,4 @@
-`[Data Structure](https://github.com/matai-2019/Fantasy/wiki/Data-structure)`
+[Data Structure](https://github.com/matai-2019/Fantasy/wiki/Data-structure)
 
 1# User Story
 
