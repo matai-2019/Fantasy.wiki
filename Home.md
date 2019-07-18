@@ -1,3 +1,5 @@
+`[Data Structure](https://github.com/matai-2019/Fantasy/wiki/Data-structure)`
+
 1# User Story
 
 1.i.  As a dungeon master I want to be able to create group and invite a maximum of 6 players in the group
