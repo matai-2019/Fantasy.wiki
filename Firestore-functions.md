@@ -12,7 +12,7 @@ getData = () => { // pull data from Firestore
   }
 ```
 
-**db.collections('users').get() **
+**db.collections('users').get()**
 This line returns a snapshot which contains a lot of info, but we will only need the docs. We can secure the docs by using a .forEach on the snapshot (passed into a .then)
 
 **doc**
