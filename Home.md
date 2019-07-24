@@ -16,4 +16,4 @@
 
 3#User Story
 
-3.i. At the end of the d&d session i want the messages to delete
+3.i. At the end of the d&d session i want to delete the session
